@@ -1,2 +1,9 @@
 # design-projeto-de-estudos
-projeto para apresentar como atividade pratica no curso.
+
+projeto teste para apresentar como atividade pratica no curso]
+
+Tecnologias
+-[] React;
+-[] JavaScript (ES6+);
+-[] HTML5;
+-[] CSS3.
